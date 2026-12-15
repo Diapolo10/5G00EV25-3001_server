@@ -145,9 +145,9 @@ testpaths = ["tests"]
 lint.select = ["ALL"]
 lint.ignore = [
     "missing-copyright-notice",          # Copyright notice
-    "incorrect-blank-line-before-class", # One blank line before class docstring
-    "multi-line-summary-first-line",     # Multi-line summary first line
-    "too-many-arguments",                # Too many arguments
+    "incorrect-blank-line-before-class-docstring", # One blank line before class docstring
+    "multiline-docstring-summary-on-separate-line",     # Multi-line summary first line
+    "too-many-parameters",                # Too many arguments
     "bad-quotes-inline-string",          # Single quotes found but double quotes preferred
     "non-empty-init-module",             # __init__ should only contain docstrings and re-exports
 ]
@@ -175,8 +175,8 @@ max-complexity = 10
 # https://beta.ruff.rs/docs/rules/
 "__init__.py" = [
     "unused-import",
-    "undefined-local-with-import-star",
-    "undefined-local-with-import-star-usage",
+    "star-import",
+    "possibly-undefined-name-with-star-import",
 ]
 "tests/*" = ["ANN", "ARG", "implicit-namespace-package", "assert"]
 "logger.py" = ["mixed-case-variable-in-class-scope"]
